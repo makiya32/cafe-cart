@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Navbar from "./components/Navbar";
-import MenuCard from "./components/MenuCard";
+import MenuCard from "./components/Menucard";
 import CartSidebar from "./components/CartSidebar";
 import menuItems from "./components/menuData";
 
